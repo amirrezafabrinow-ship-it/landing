@@ -167,7 +167,7 @@ function App() {
 
       <div ref={canRef} className="can-stage" aria-hidden="true">
         <div className="can-halo" />
-        <img className="hero-can" src="/rani-three-jewels.svg" alt="" draggable="false" />
+        <img className="hero-can" src="/rani-three-jewels.webp" alt="" draggable="false" />
         <div className="can-ground-shadow" />
       </div>
 
