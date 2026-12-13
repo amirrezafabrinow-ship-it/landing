@@ -167,7 +167,7 @@ function App() {
 
       <div ref={canRef} className="can-stage" role="img" aria-label="RANI Three Jewels Cocktail fruit drink can, 235 ml">
         <div className="can-halo" />
-        <img className="hero-can" src="/rani-three-jewels.webp" alt="" draggable="false" />
+        <img className="hero-can" src={`${import.meta.env.BASE_URL}rani-three-jewels.webp`} alt="RANI Three Jewels Cocktail fruit drink can, 235 ml" draggable="false" />
         <div className="can-ground-shadow" />
       </div>
 
