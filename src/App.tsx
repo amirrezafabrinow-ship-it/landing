@@ -8,11 +8,11 @@ gsap.registerPlugin(ScrollTrigger);
 function FruitCloud({ variant }: { variant: "hero" | "green" | "juice" | "final" }) {
   return (
     <div className={"fruit-cloud fruit-cloud--" + variant} aria-hidden="true">
-      <span className="fruit-shape fruit-shape--orange" />
-      <span className="fruit-shape fruit-shape--slice" />
-      <span className="fruit-shape fruit-shape--mango" />
-      <span className="fruit-shape fruit-shape--leaf" />
-      <span className="fruit-shape fruit-shape--berry" />
+      <span data-depth="18" className="fruit-shape fruit-shape--orange" />
+      <span data-depth="-24" className="fruit-shape fruit-shape--slice" />
+      <span data-depth="32" className="fruit-shape fruit-shape--mango" />
+      <span data-depth="-14" className="fruit-shape fruit-shape--leaf" />
+      <span data-depth="22" className="fruit-shape fruit-shape--berry" />
     </div>
   );
 }
@@ -165,7 +165,7 @@ function App() {
 
       <div className="scroll-progress" aria-hidden="true"><div ref={progressRef} className="scroll-progress__bar" /></div>
 
-      <div ref={canRef} className="can-stage" aria-hidden="true">
+      <div ref={canRef} className="can-stage" role="img" aria-label="RANI Three Jewels Cocktail fruit drink can, 235 ml">
         <div className="can-halo" />
         <img className="hero-can" src="/rani-three-jewels.webp" alt="" draggable="false" />
         <div className="can-ground-shadow" />
